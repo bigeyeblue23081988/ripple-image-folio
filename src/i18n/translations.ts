@@ -35,7 +35,7 @@ export const translations = {
     },
     showreel: {
       caption: "Showreel",
-      sub: "Bigeye Blue in 25 seconds",
+      sub: "Bigeye Blue in half a minute",
       soundOn: "Sound on",
       soundOff: "Sound off",
       ariaLabel: "Bigeye Blue showreel — fragments of our documentaries and productions",
@@ -237,7 +237,7 @@ export const translations = {
     },
     showreel: {
       caption: "Showreel",
-      sub: "Bigeye Blue in 25 seconden",
+      sub: "Bigeye Blue in een halve minuut",
       soundOn: "Geluid aan",
       soundOff: "Geluid uit",
       ariaLabel: "Showreel van Bigeye Blue — fragmenten uit onze documentaires en producties",
