@@ -36,8 +36,8 @@ export function SiteNav() {
       onClick={() => setLang(code)}
       aria-pressed={lang === code}
       aria-label={code === "en" ? "English" : "Nederlands"}
-      className={`text-xs md:text-sm font-bold uppercase tracking-tight transition-colors duration-300 hover:text-accent ${
-        lang === code ? "text-foreground" : "text-foreground/35"
+      className={`py-2 px-1 text-xs md:text-sm font-bold uppercase tracking-tight transition-colors duration-300 hover:text-accent ${
+        lang === code ? "text-foreground underline underline-offset-4 decoration-2" : "text-foreground/60"
       }`}
     >
       {code}

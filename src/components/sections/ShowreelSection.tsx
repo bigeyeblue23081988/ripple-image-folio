@@ -2,8 +2,8 @@ import { useRef, useState } from "react";
 import { Volume2, VolumeX } from "lucide-react";
 import { useLang } from "@/i18n/LanguageProvider";
 
-const showreelUrl = "/showreel.mp4";
-import rainbowNation from "@/assets/rainbow-nation.jpg";
+const showreelUrl = "/bigeye-blue-showreel.mp4";
+const posterUrl = "/images/showreel-poster.jpg";
 
 /**
  * The showreel: starts playing silently as soon as it scrolls into view,
@@ -28,7 +28,7 @@ export function ShowreelSection() {
           <video
             ref={videoRef}
             src={showreelUrl}
-            poster={rainbowNation}
+            poster={posterUrl}
             autoPlay
             muted
             loop
@@ -61,7 +61,7 @@ export function ShowreelSection() {
               <p className="text-[11px] md:text-xs font-semibold uppercase tracking-wider">
                 {t.showreel.caption}
               </p>
-              <p className="mt-1 text-[10px] font-light uppercase tracking-[0.18em] text-foreground/50">
+              <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-foreground/65">
                 {t.showreel.sub}
               </p>
             </div>

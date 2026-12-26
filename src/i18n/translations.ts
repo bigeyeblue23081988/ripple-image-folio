@@ -15,7 +15,7 @@ export const translations = {
       label: "Bigeye Blue",
       lead: "Bigeye Blue makes stories that set things in motion",
       body1:
-        "We believe good ideas don't come from having many people around the table. They come when the right people join forces. So we like to work small. Personal. With short lines and deep involvement. From the first thought to the final frame, we're involved.",
+        "We believe good ideas don't come from having many people around the table. They come when the right people join forces. So we like to work small. Personal. Close contact, real involvement. From the first thought to the final frame, we're involved.",
       body2:
         "We make documentaries, reportages and podcasts for broadcasters, cultural organisations and social initiatives.",
     },
@@ -35,7 +35,7 @@ export const translations = {
     },
     showreel: {
       caption: "Showreel",
-      sub: "Bigeye Blue in 30 seconds",
+      sub: "Bigeye Blue in 25 seconds",
       soundOn: "Sound on",
       soundOff: "Sound off",
       ariaLabel: "Bigeye Blue showreel — fragments of our documentaries and productions",
@@ -91,8 +91,8 @@ export const translations = {
         {
           title: "Rainbow Nation",
           channel: "Canvas",
-          meta: "Documentary",
-          text: "A documentary about LGBT rights in South Africa. Nominated for the Africa Movie Academy Awards 2024.",
+          meta: "Documentary, 2024",
+          text: "A documentary about LGBT rights in South Africa. Made with Ilse Schooneknaep. Nominated for the Africa Movie Academy Awards 2024.",
           alt: "Poster of the documentary Rainbow Nation by Marieke Dermul, about LGBT rights in South Africa",
           links: [
             { href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/", label: "Read the article on VRT NWS" },
@@ -141,7 +141,7 @@ export const translations = {
       title: "Led by director Marieke Dermul",
       quote:
         "We are curious about people. About what moves them, what they do not say right away, and about the stories that stay with you.",
-      bio: "Marieke Dermul makes documentaries and reportages about people you don't often hear. She has worked for Canvas, VRT MAX and VRT NWS, among others. Her films are about loneliness, illness, homelessness and LGBT rights.",
+      bio: "Marieke Dermul makes documentaries and reportages about people whose voices are rarely heard. She has worked for Canvas, VRT MAX and VRT NWS, among others. Her films are about loneliness, illness, homelessness and LGBT rights.",
       body: "Bigeye Blue is small on purpose: a documentary maker's eye for content, the flexibility of a compact crew, and a place of our own in Ghent where an idea can grow into a finished production.",
       cta: "Talk to us",
       photoAlt: "Portrait of director Marieke Dermul, founder of Bigeye Blue",
@@ -193,7 +193,7 @@ export const translations = {
         },
         {
           title: "Workshops & talks",
-          text: "On interviewing, documentary making and handling vulnerable stories.",
+          text: "On interviewing, documentary making and treating vulnerable stories with care.",
         },
       ],
     },
@@ -237,7 +237,7 @@ export const translations = {
     },
     showreel: {
       caption: "Showreel",
-      sub: "Bigeye Blue in 30 seconden",
+      sub: "Bigeye Blue in 25 seconden",
       soundOn: "Geluid aan",
       soundOff: "Geluid uit",
       ariaLabel: "Showreel van Bigeye Blue — fragmenten uit onze documentaires en producties",
@@ -293,8 +293,8 @@ export const translations = {
         {
           title: "Rainbow Nation",
           channel: "Canvas",
-          meta: "Documentaire",
-          text: "Een documentaire over de lgbt-rechten in Zuid-Afrika. Genomineerd voor de Africa Movie Academy Awards 2024.",
+          meta: "Documentaire, 2024",
+          text: "Een documentaire over de lgbt-rechten in Zuid-Afrika. Gemaakt met Ilse Schooneknaep. Genomineerd voor de Africa Movie Academy Awards 2024.",
           alt: "Affiche van de documentaire Rainbow Nation van Marieke Dermul, over de lgbt-rechten in Zuid-Afrika",
           links: [
             { href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/", label: "Lees het artikel op VRT NWS" },
