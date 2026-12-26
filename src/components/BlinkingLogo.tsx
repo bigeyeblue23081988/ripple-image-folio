@@ -1,4 +1,4 @@
-import logo from "@/assets/house/logo-black.png";
+import logo from "@/assets/house/logo-blue.png";
 
 /**
  * The logo, with an eyelid over the eye in the B. It blinks twice shortly after
@@ -13,7 +13,7 @@ export function BlinkingLogo({ className = "" }: { className?: string }) {
         viewBox="0 0 930 382"
         className="logo-eye pointer-events-none absolute inset-0 h-full w-full"
       >
-        <rect className="logo-lid" x="8" y="30" width="116" height="122" fill="#121010" />
+        <rect className="logo-lid" x="8" y="30" width="116" height="122" fill="hsl(var(--ink))" />
         <path
           className="logo-lash"
           d="M18 88Q66 130 114 88"
