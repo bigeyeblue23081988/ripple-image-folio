@@ -152,6 +152,37 @@
     animation: fade-in-up 1s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
+  /* The eye in the logo: a lid that drops, and a lash line while it is shut. */
+  .logo-lid {
+    transform-box: fill-box;
+    transform-origin: top;
+    transform: scaleY(0);
+    animation: logo-lid 1.5s ease-in-out 1.2s 1;
+  }
+  .logo-lash {
+    opacity: 0;
+    animation: logo-lash 1.5s linear 1.2s 1;
+  }
+  .group:hover .logo-lid { animation: logo-lid-once 0.55s ease-in-out 1; }
+  .group:hover .logo-lash { animation: logo-lash-once 0.55s linear 1; }
+
+  @keyframes logo-lid {
+    0%, 38%, 62%, 100% { transform: scaleY(0); }
+    12%, 22%, 74%, 82% { transform: scaleY(1); }
+  }
+  @keyframes logo-lash {
+    0%, 11%, 24%, 73%, 84%, 100% { opacity: 0; }
+    12%, 22%, 74%, 82% { opacity: 1; }
+  }
+  @keyframes logo-lid-once {
+    0%, 100% { transform: scaleY(0); }
+    35%, 60% { transform: scaleY(1); }
+  }
+  @keyframes logo-lash-once {
+    0%, 33%, 63%, 100% { opacity: 0; }
+    35%, 60% { opacity: 1; }
+  }
+
   /* Slow cinematic settle for the hero photograph. */
   .animate-hero-zoom img {
     animation: hero-zoom 3.2s cubic-bezier(0.22, 1, 0.36, 1) both;
@@ -359,6 +390,10 @@
     .hero-line {
       animation: none;
     }
+    .logo-lid,
+    .logo-lash,
+    .group:hover .logo-lid,
+    .group:hover .logo-lash { animation: none; }
     .hero-line { transform: none; }
     [data-parallax] { transform: none !important; }
     .client-mark {

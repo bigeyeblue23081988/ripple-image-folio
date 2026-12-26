@@ -19,16 +19,19 @@ export function HeroSection() {
 
         <div
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/20 to-transparent"
+          className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/50 to-ink/10"
         />
 
         <div className="absolute inset-x-0 bottom-0">
           <div className="container-wide pb-7 sm:pb-10 md:pb-14">
-            <h1 className="max-w-[19rem] sm:max-w-sm md:max-w-md lg:max-w-xl text-ink-foreground animate-fade-in-up">
-              <span className="block text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight">
+            <p className="mb-3 md:mb-5 text-xs sm:text-sm font-bold uppercase tracking-[0.14em] text-ink-foreground animate-fade-in">
+              {t.hero.kicker}
+            </p>
+            <h1 className="max-w-[20rem] sm:max-w-xl md:max-w-3xl lg:max-w-4xl text-ink-foreground tracking-tight animate-fade-in-up">
+              <span className="block text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.02] text-balance">
                 {t.hero.overlayLine1}
               </span>
-              <span className="mt-2 md:mt-3 block max-w-[19rem] sm:max-w-sm md:max-w-md lg:max-w-xl text-lg sm:text-2xl md:text-4xl lg:text-5xl font-light leading-[1.15] tracking-tight text-ink-foreground/90">
+              <span className="mt-2 md:mt-4 block text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light leading-[1.1]">
                 {t.hero.overlayLine2}
               </span>
             </h1>

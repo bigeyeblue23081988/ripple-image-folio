@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/house/logo-black.png";
+import { BlinkingLogo } from "@/components/BlinkingLogo";
 import { useLang } from "@/i18n/LanguageProvider";
 
 export function SiteNav() {
@@ -61,10 +61,8 @@ export function SiteNav() {
           }`}
         >
           <a href="#top" aria-label={t.nav.backToTop} className="shrink-0 group">
-            <img
-              src={logo}
-              alt="Bigeye Blue"
-              className={`w-auto transition-all duration-500 group-hover:scale-[1.02] ${
+            <BlinkingLogo
+              className={`transition-[height] duration-500 ${
                 scrolled ? "h-8 md:h-10" : "h-10 md:h-14"
               }`}
             />
