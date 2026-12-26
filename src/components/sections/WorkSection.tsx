@@ -11,7 +11,7 @@ import jongThuis from "@/assets/jong-en-op-zoek-naar-een-thuis.jpg";
 const seriesImages = [jongThuis, jongZiek, jongEenzaam];
 
 // Same order as t.work.items. Portrait poster next to the original landscape
-// poster at the same height, then a wide still with its text beside it.
+// poster at the same height, then a smaller still with its text beside it.
 const projects = [
   {
     image: rainbowNation,
@@ -27,7 +27,7 @@ const projects = [
   {
     image: popsong,
     article: "md:col-span-12 md:grid md:grid-cols-12 md:items-end md:gap-x-8",
-    frame: "aspect-[3/2] md:col-span-8",
+    frame: "aspect-[3/2] md:col-span-5",
   },
 ];
 
@@ -135,7 +135,7 @@ export function WorkSection() {
                   className={`absolute inset-0 h-full ${coverClass}`}
                 />
               </div>
-              <div className="mt-5 md:col-span-4">
+              <div className={i === 2 ? "mt-5 md:mt-0 md:col-span-6" : "mt-5"}>
                 <h3 className="text-xl md:text-2xl font-bold tracking-tight">
                   {item.title}
                 </h3>

@@ -112,9 +112,12 @@ export const translations = {
         },
         {
           title: "European Citizen Popsong",
-          meta: "Creative documentary project",
-          text: "A creative documentary project putting the unity of Europe under the magnifying glass. Nominated for the Filipa Bragança Award at the Edinburgh Festival Fringe and toured across Europe and beyond.",
+          meta: "Creative documentary project, 2018",
+          text: "A musical search across Europe: is there such a thing as feeling European? Nominated for the Filipa Bragança Award at the Edinburgh Festival Fringe, then on tour.",
           alt: "A singer with a microphone and a portable amplifier on a pebble beach beside crashing waves, from European Citizen Popsong",
+          links: [
+            { href: "https://festival18.summerhall.co.uk/event/european-citizen-popsong/", label: "Summerhall, Edinburgh" },
+          ],
         },
       ],
     },
@@ -314,9 +317,12 @@ export const translations = {
         },
         {
           title: "European Citizen Popsong",
-          meta: "Creatief documentaireproject",
-          text: "Een creatief documentaireproject waarin de eenheid in Europa onder de loep genomen wordt. Genomineerd voor de Filipa Bragança Award op het Edinburgh Festival Fringe en daarna op tour door heel Europa en daarbuiten.",
+          meta: "Creatief documentaireproject, 2018",
+          text: "Een muzikale zoektocht door Europa: bestaat er zoiets als een Europees gevoel? Genomineerd voor de Filipa Bragança Award op het Edinburgh Festival Fringe, daarna op tournee.",
           alt: "Een zangeres met micro en draagbare versterker op een kiezelstrand naast opspattende golven, uit European Citizen Popsong",
+          links: [
+            { href: "https://festival18.summerhall.co.uk/event/european-citizen-popsong/", label: "Summerhall, Edinburgh" },
+          ],
         },
       ],
     },
