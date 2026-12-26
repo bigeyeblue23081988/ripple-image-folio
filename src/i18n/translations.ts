@@ -13,7 +13,7 @@ export const translations = {
     },
     intro: {
       label: "Bigeye Blue",
-      lead: "Bigeye Blue is a small-scale production house for stories that set things in motion",
+      lead: "Bigeye Blue makes stories that set things in motion",
       body1:
         "We believe good ideas don't come from having many people around the table. They come when the right people join forces. So we like to work small. Personal. With short lines and deep involvement. From the first thought to the final frame, we're involved.",
       body2:
@@ -215,7 +215,7 @@ export const translations = {
     },
     intro: {
       label: "Bigeye Blue",
-      lead: "Bigeye Blue is een kleinschalig productiehuis voor verhalen die iets in beweging zetten",
+      lead: "Bigeye Blue maakt verhalen die iets in beweging zetten",
       body1:
         "We geloven dat goede ideeën niet ontstaan omdat er veel mensen rond de tafel zitten. Ze ontstaan wanneer de juiste mensen de krachten bundelen. Dus werken we graag klein. Persoonlijk. Met korte lijnen en veel betrokkenheid. Van de eerste gedachte tot het laatste frame zijn we betrokken.",
       body2:
