@@ -92,6 +92,8 @@ export const translations = {
           meta: "Documentary",
           text: "A documentary about LGBT rights in South Africa. Nominated for the Africa Movie Academy Awards 2024.",
           alt: "Poster of the documentary Rainbow Nation by Marieke Dermul, about LGBT rights in South Africa",
+          href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/",
+          linkLabel: "Read the article on VRT NWS",
         },
         {
           title: "Pride is Protest!",
@@ -285,6 +287,8 @@ export const translations = {
           meta: "Documentaire",
           text: "Een documentaire over de lgbt-rechten in Zuid-Afrika. Genomineerd voor de Africa Movie Academy Awards 2024.",
           alt: "Affiche van de documentaire Rainbow Nation van Marieke Dermul, over de lgbt-rechten in Zuid-Afrika",
+          href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/",
+          linkLabel: "Lees het artikel op VRT NWS",
         },
         {
           title: "Pride is Protest!",
