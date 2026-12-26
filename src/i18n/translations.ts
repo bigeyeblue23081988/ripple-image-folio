@@ -104,8 +104,9 @@ export const translations = {
           text: "New York, fifty years after Stonewall: is Pride still a protest, or mostly a party? Made with Filip Tielens, with support from Fonds Pascal Decroos.",
           alt: "A demonstrator in New York holding two signs in front of a large trans flag, poster image of the documentary Pride is Protest!",
           links: [
-            { href: "https://www.knack.be/nieuws/marieke-dermul-en-filip-tielens-over-hun-docu-de-pride-parades-blijven-nodig/", label: "Read the interview in Knack" },
-            { href: "https://www.fondspascaldecroos.org/en/pride-protest", label: "More about this documentary" },
+            { href: "https://www.knack.be/nieuws/marieke-dermul-en-filip-tielens-over-hun-docu-de-pride-parades-blijven-nodig/", label: "Interview in Knack" },
+            { href: "https://www.flandersimage.com/titles/pride-is-protest", label: "Flanders Image" },
+            { href: "https://www.fondspascaldecroos.org/en/pride-protest", label: "Fonds Pascal Decroos" },
           ],
         },
         {
@@ -303,8 +304,9 @@ export const translations = {
           text: "New York, vijftig jaar na Stonewall: is Pride nog een protest, of vooral een feest? Gemaakt met Filip Tielens, met steun van Fonds Pascal Decroos.",
           alt: "Een betoger in New York met twee protestborden voor een grote transvlag, affichebeeld van de documentaire Pride is Protest!",
           links: [
-            { href: "https://www.knack.be/nieuws/marieke-dermul-en-filip-tielens-over-hun-docu-de-pride-parades-blijven-nodig/", label: "Lees het interview in Knack" },
-            { href: "https://www.fondspascaldecroos.org/nl/pride-is-protest", label: "Meer over deze documentaire" },
+            { href: "https://www.knack.be/nieuws/marieke-dermul-en-filip-tielens-over-hun-docu-de-pride-parades-blijven-nodig/", label: "Interview in Knack" },
+            { href: "https://www.flandersimage.com/titles/pride-is-protest", label: "Flanders Image" },
+            { href: "https://www.fondspascaldecroos.org/nl/pride-is-protest", label: "Fonds Pascal Decroos" },
           ],
         },
         {
