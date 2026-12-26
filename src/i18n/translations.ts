@@ -30,8 +30,8 @@ export const translations = {
       ctaLocation: "See our place",
       ctaProduction: "Talk about an idea",
       kicker: "Bigeye Blue, a production house in Ghent",
-      overlayLine1: "We look where others look away.",
-      overlayLine2: "And see what others don't.",
+      overlayLine1: "We see what others don't.",
+      overlayLine2: "And turn it into a story.",
     },
     showreel: {
       caption: "Showreel",
@@ -232,8 +232,8 @@ export const translations = {
       ctaLocation: "Bekijk onze plek",
       ctaProduction: "Over een idee praten",
       kicker: "Bigeye Blue, productiehuis in Gent",
-      overlayLine1: "We kijken waar anderen wegkijken.",
-      overlayLine2: "En zien wat anderen niet zien.",
+      overlayLine1: "We zien wat anderen niet zien.",
+      overlayLine2: "En maken er een verhaal van.",
     },
     showreel: {
       caption: "Showreel",
