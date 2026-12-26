@@ -152,6 +152,15 @@
     animation: fade-in-up 1s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
+  /* While the opening eye plays, the page waits behind it. */
+  .intro-playing .animate-fade-in,
+  .intro-playing .animate-fade-in-up,
+  .intro-playing .animate-hero-zoom img,
+  .intro-playing .logo-lid,
+  .intro-playing .logo-lash {
+    animation-play-state: paused;
+  }
+
   /* The eye in the logo: a lid that drops, and a lash line while it is shut. */
   .logo-lid {
     transform-box: fill-box;
