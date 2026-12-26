@@ -67,6 +67,8 @@ export const translations = {
             title: "Jong & op zoek naar een thuis",
             channel: "VRT MAX",
             text: "About being young without a place that feels like home.",
+            href: "https://www.vrt.be/vrtmax/a-z/jong-en-op-zoek-naar-een-thuis/",
+            linkLabel: "Watch on VRT MAX",
             alt: "A young man with a backpack sitting on a stone balustrade above the railway tracks, cover of the VRT MAX docuseries Jong & op zoek naar een thuis",
           },
           {
@@ -258,6 +260,8 @@ export const translations = {
             title: "Jong & op zoek naar een thuis",
             channel: "VRT MAX",
             text: "Over jong zijn zonder een plek die als thuis voelt.",
+            href: "https://www.vrt.be/vrtmax/a-z/jong-en-op-zoek-naar-een-thuis/",
+            linkLabel: "Bekijk op VRT MAX",
             alt: "Een jonge man met rugzak op een stenen balustrade boven de sporen, cover van de VRT MAX-docureeks Jong & op zoek naar een thuis",
           },
           {

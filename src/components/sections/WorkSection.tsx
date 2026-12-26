@@ -97,6 +97,16 @@ export function WorkSection() {
               <Channel name={item.channel} />
             </p>
             <p className="mt-3 body-copy">{item.text}</p>
+            {"href" in item && (
+              <a
+                href={item.href}
+                target="_blank"
+                rel="noreferrer"
+                className="btn-quiet mt-5"
+              >
+                {item.linkLabel}
+              </a>
+            )}
           </article>
         ))}
       </div>
