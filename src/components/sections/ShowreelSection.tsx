@@ -40,7 +40,7 @@ export function ShowreelSection() {
           <button
             type="button"
             onClick={toggleSound}
-            className="absolute bottom-4 right-4 md:bottom-6 md:right-6 inline-flex items-center gap-2 bg-foreground/80 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-background backdrop-blur-sm transition-colors duration-300 hover:bg-accent hover:text-accent-foreground"
+            className="absolute bottom-3 left-3 md:bottom-6 md:left-6 inline-flex items-center gap-2 bg-foreground/80 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-background backdrop-blur-sm transition-colors duration-300 hover:bg-accent hover:text-accent-foreground"
           >
             {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
             {muted ? t.showreel.soundOn : t.showreel.soundOff}
