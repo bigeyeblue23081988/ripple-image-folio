@@ -45,6 +45,25 @@ function Channel({ name }: { name: string }) {
   );
 }
 
+/** Where to watch or read more. */
+function Links({ links }: { links: readonly { href: string; label: string }[] }) {
+  return (
+    <p className="mt-5 flex flex-wrap gap-x-8 gap-y-4">
+      {links.map((link) => (
+        <a
+          key={link.href}
+          href={link.href}
+          target="_blank"
+          rel="noreferrer"
+          className="btn-quiet"
+        >
+          {link.label}
+        </a>
+      ))}
+    </p>
+  );
+}
+
 /**
  * Work: the "Jong &" series for VRT MAX first, then the single projects.
  */
@@ -97,16 +116,7 @@ export function WorkSection() {
               <Channel name={item.channel} />
             </p>
             <p className="mt-3 body-copy">{item.text}</p>
-            {"href" in item && (
-              <a
-                href={item.href}
-                target="_blank"
-                rel="noreferrer"
-                className="btn-quiet mt-5"
-              >
-                {item.linkLabel}
-              </a>
-            )}
+            {"links" in item && <Links links={item.links} />}
           </article>
         ))}
       </div>
@@ -134,16 +144,7 @@ export function WorkSection() {
                   {item.meta}
                 </p>
                 <p className="mt-3 body-copy md:max-w-lg">{item.text}</p>
-                {"href" in item && (
-                  <a
-                    href={item.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn-quiet mt-5"
-                  >
-                    {item.linkLabel}
-                  </a>
-                )}
+                {"links" in item && <Links links={item.links} />}
               </div>
             </article>
           );

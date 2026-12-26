@@ -67,8 +67,9 @@ export const translations = {
             title: "Jong & op zoek naar een thuis",
             channel: "VRT MAX",
             text: "About being young without a place that feels like home.",
-            href: "https://www.vrt.be/vrtmax/a-z/jong-en-op-zoek-naar-een-thuis/",
-            linkLabel: "Watch on VRT MAX",
+            links: [
+              { href: "https://www.vrt.be/vrtmax/a-z/jong-en-op-zoek-naar-een-thuis/", label: "Watch on VRT MAX" },
+            ],
             alt: "A young man with a backpack sitting on a stone balustrade above the railway tracks, cover of the VRT MAX docuseries Jong & op zoek naar een thuis",
           },
           {
@@ -92,8 +93,9 @@ export const translations = {
           meta: "Documentary",
           text: "A documentary about LGBT rights in South Africa. Nominated for the Africa Movie Academy Awards 2024.",
           alt: "Poster of the documentary Rainbow Nation by Marieke Dermul, about LGBT rights in South Africa",
-          href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/",
-          linkLabel: "Read the article on VRT NWS",
+          links: [
+            { href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/", label: "Read the article on VRT NWS" },
+          ],
         },
         {
           title: "Pride is Protest!",
@@ -101,8 +103,10 @@ export const translations = {
           meta: "Documentary, 2020",
           text: "New York, fifty years after Stonewall: is Pride still a protest, or mostly a party? Made with Filip Tielens, with support from Fonds Pascal Decroos.",
           alt: "A demonstrator in New York holding two signs in front of a large trans flag, poster image of the documentary Pride is Protest!",
-          href: "https://www.fondspascaldecroos.org/en/pride-protest",
-          linkLabel: "More about this documentary",
+          links: [
+            { href: "https://www.knack.be/nieuws/marieke-dermul-en-filip-tielens-over-hun-docu-de-pride-parades-blijven-nodig/", label: "Read the interview in Knack" },
+            { href: "https://www.fondspascaldecroos.org/en/pride-protest", label: "More about this documentary" },
+          ],
         },
         {
           title: "European Citizen Popsong",
@@ -262,8 +266,9 @@ export const translations = {
             title: "Jong & op zoek naar een thuis",
             channel: "VRT MAX",
             text: "Over jong zijn zonder een plek die als thuis voelt.",
-            href: "https://www.vrt.be/vrtmax/a-z/jong-en-op-zoek-naar-een-thuis/",
-            linkLabel: "Bekijk op VRT MAX",
+            links: [
+              { href: "https://www.vrt.be/vrtmax/a-z/jong-en-op-zoek-naar-een-thuis/", label: "Bekijk op VRT MAX" },
+            ],
             alt: "Een jonge man met rugzak op een stenen balustrade boven de sporen, cover van de VRT MAX-docureeks Jong & op zoek naar een thuis",
           },
           {
@@ -287,8 +292,9 @@ export const translations = {
           meta: "Documentaire",
           text: "Een documentaire over de lgbt-rechten in Zuid-Afrika. Genomineerd voor de Africa Movie Academy Awards 2024.",
           alt: "Affiche van de documentaire Rainbow Nation van Marieke Dermul, over de lgbt-rechten in Zuid-Afrika",
-          href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/",
-          linkLabel: "Lees het artikel op VRT NWS",
+          links: [
+            { href: "https://www.vrt.be/vrtnws/nl/2024/05/15/verkracht-omdat-ik-lesbisch-ben-holebi-s-in-zuid-afrika-schet/", label: "Lees het artikel op VRT NWS" },
+          ],
         },
         {
           title: "Pride is Protest!",
@@ -296,8 +302,10 @@ export const translations = {
           meta: "Documentaire, 2020",
           text: "New York, vijftig jaar na Stonewall: is Pride nog een protest, of vooral een feest? Gemaakt met Filip Tielens, met steun van Fonds Pascal Decroos.",
           alt: "Een betoger in New York met twee protestborden voor een grote transvlag, affichebeeld van de documentaire Pride is Protest!",
-          href: "https://www.fondspascaldecroos.org/nl/pride-is-protest",
-          linkLabel: "Meer over deze documentaire",
+          links: [
+            { href: "https://www.knack.be/nieuws/marieke-dermul-en-filip-tielens-over-hun-docu-de-pride-parades-blijven-nodig/", label: "Lees het interview in Knack" },
+            { href: "https://www.fondspascaldecroos.org/nl/pride-is-protest", label: "Meer over deze documentaire" },
+          ],
         },
         {
           title: "European Citizen Popsong",
