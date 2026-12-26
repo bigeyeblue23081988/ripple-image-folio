@@ -91,7 +91,7 @@ export const translations = {
         {
           title: "Rainbow Nation",
           channel: "Canvas",
-          meta: "Documentary, 2024",
+          meta: "Documentary",
           text: "A documentary about LGBT rights in South Africa. Made with Ilse Schooneknaep. Nominated for the Africa Movie Academy Awards 2024.",
           alt: "Poster of the documentary Rainbow Nation by Marieke Dermul, about LGBT rights in South Africa",
           links: [
@@ -101,7 +101,7 @@ export const translations = {
         {
           title: "Pride is Protest!",
           channel: "Canvas",
-          meta: "Documentary, 2020",
+          meta: "Documentary",
           text: "New York, fifty years after Stonewall: is Pride still a protest, or mostly a party? Made with Filip Tielens, with support from Fonds Pascal Decroos.",
           alt: "A demonstrator in New York holding two signs in front of a large trans flag, poster image of the documentary Pride is Protest!",
           links: [
@@ -112,7 +112,7 @@ export const translations = {
         },
         {
           title: "European Citizen Popsong",
-          meta: "Creative documentary project, 2018",
+          meta: "Creative documentary project",
           text: "A musical search across Europe: is there such a thing as feeling European? Nominated for the Filipa Bragança Award at the Edinburgh Festival Fringe, then on tour.",
           alt: "A singer with a microphone and a portable amplifier on a pebble beach beside crashing waves, from European Citizen Popsong",
         },
@@ -293,7 +293,7 @@ export const translations = {
         {
           title: "Rainbow Nation",
           channel: "Canvas",
-          meta: "Documentaire, 2024",
+          meta: "Documentaire",
           text: "Een documentaire over de lgbt-rechten in Zuid-Afrika. Gemaakt met Ilse Schooneknaep. Genomineerd voor de Africa Movie Academy Awards 2024.",
           alt: "Affiche van de documentaire Rainbow Nation van Marieke Dermul, over de lgbt-rechten in Zuid-Afrika",
           links: [
@@ -303,7 +303,7 @@ export const translations = {
         {
           title: "Pride is Protest!",
           channel: "Canvas",
-          meta: "Documentaire, 2020",
+          meta: "Documentaire",
           text: "New York, vijftig jaar na Stonewall: is Pride nog een protest, of vooral een feest? Gemaakt met Filip Tielens, met steun van Fonds Pascal Decroos.",
           alt: "Een betoger in New York met twee protestborden voor een grote transvlag, affichebeeld van de documentaire Pride is Protest!",
           links: [
@@ -314,7 +314,7 @@ export const translations = {
         },
         {
           title: "European Citizen Popsong",
-          meta: "Creatief documentaireproject, 2018",
+          meta: "Creatief documentaireproject",
           text: "Een muzikale zoektocht door Europa: bestaat er zoiets als een Europees gevoel? Genomineerd voor de Filipa Bragança Award op het Edinburgh Festival Fringe, daarna op tournee.",
           alt: "Een zangeres met micro en draagbare versterker op een kiezelstrand naast opspattende golven, uit European Citizen Popsong",
         },
