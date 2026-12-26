@@ -140,6 +140,7 @@ export const translations = {
       title: "Led by director Marieke Dermul",
       quote:
         "We are curious about people. About what moves them, what they do not say right away, and about the stories that stay with you.",
+      bio: "Marieke Dermul makes documentaries and reportages about people you don't often hear. She has worked for Canvas, VRT MAX and VRT NWS, among others. Her films are about loneliness, illness, homelessness and LGBT rights.",
       body: "Bigeye Blue is small on purpose: a documentary maker's eye for content, the flexibility of a compact crew, and a place of our own in Ghent where an idea can grow into a finished production.",
       cta: "Talk to us",
       photoAlt: "Portrait of director Marieke Dermul, founder of Bigeye Blue",
@@ -167,7 +168,7 @@ export const translations = {
       ariaLabel: "Services",
       label: "Services",
       title: "What we can do for you",
-      lead: "From first conversation to final cut. We have worked for VRT NWS, Canvas, VRT MAX and Motionmakers, among others.",
+      lead: "From first conversation to final cut. We have worked for VRT NWS, Canvas, VRT MAX and Motionmakers, and for cultural and civil society organisations.",
       items: [
         {
           title: "Documentary & docuseries",
@@ -340,6 +341,7 @@ export const translations = {
       title: "Onder leiding van regisseur Marieke Dermul",
       quote:
         "We zijn nieuwsgierig naar mensen. Naar wat hen beweegt, wat ze niet meteen vertellen en naar verhalen die blijven hangen.",
+      bio: "Marieke Dermul maakt documentaires en reportages over mensen die je niet vaak hoort. Ze werkte onder meer voor Canvas, VRT MAX en VRT NWS. Haar films gaan over eenzaamheid, ziekte, thuisloosheid en lgbt-rechten.",
       body: "Bigeye Blue is bewust klein: de inhoudelijke blik van een documentairemaker, de flexibiliteit van een kleine ploeg en een eigen plek in Gent waar een idee kan uitgroeien tot een afgewerkte productie.",
       cta: "Praat met ons",
       photoAlt: "Portret van regisseur Marieke Dermul, oprichter van Bigeye Blue",
@@ -367,7 +369,7 @@ export const translations = {
       ariaLabel: "Diensten",
       label: "Diensten",
       title: "Wat we voor je kunnen doen",
-      lead: "Van eerste gesprek tot finale montage. We werkten onder meer voor VRT NWS, Canvas, VRT MAX en Motionmakers.",
+      lead: "Van eerste gesprek tot finale montage. We werkten onder meer voor VRT NWS, Canvas, VRT MAX en Motionmakers, en voor culturele organisaties en organisaties uit het middenveld.",
       items: [
         {
           title: "Documentaire & docureeks",
