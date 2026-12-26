@@ -115,9 +115,6 @@ export const translations = {
           meta: "Creative documentary project, 2018",
           text: "A musical search across Europe: is there such a thing as feeling European? Nominated for the Filipa Bragança Award at the Edinburgh Festival Fringe, then on tour.",
           alt: "A singer with a microphone and a portable amplifier on a pebble beach beside crashing waves, from European Citizen Popsong",
-          links: [
-            { href: "https://festival18.summerhall.co.uk/event/european-citizen-popsong/", label: "Summerhall, Edinburgh" },
-          ],
         },
       ],
     },
@@ -320,9 +317,6 @@ export const translations = {
           meta: "Creatief documentaireproject, 2018",
           text: "Een muzikale zoektocht door Europa: bestaat er zoiets als een Europees gevoel? Genomineerd voor de Filipa Bragança Award op het Edinburgh Festival Fringe, daarna op tournee.",
           alt: "Een zangeres met micro en draagbare versterker op een kiezelstrand naast opspattende golven, uit European Citizen Popsong",
-          links: [
-            { href: "https://festival18.summerhall.co.uk/event/european-citizen-popsong/", label: "Summerhall, Edinburgh" },
-          ],
         },
       ],
     },
