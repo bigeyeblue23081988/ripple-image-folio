@@ -1,16 +1,17 @@
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 import logo from "@/assets/house/logo-black.png";
 import { useLang } from "@/i18n/LanguageProvider";
 
 export function SiteNav() {
   const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
   const { t, lang, setLang } = useLang();
 
   const links = [
     { label: t.nav.work, href: "#work" },
-    { label: t.nav.create, href: "#what-we-create" },
-    { label: t.nav.location, href: "#filming-location" },
-    { label: t.nav.guesthouse, href: "#guesthouse" },
+    { label: t.nav.location, href: "#our-place" },
+    { label: t.nav.services, href: "#services" },
     { label: t.nav.contact, href: "#contact" },
   ];
 
@@ -20,6 +21,13 @@ export function SiteNav() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
 
   const langBtn = (code: "en" | "nl") => (
     <button
@@ -39,7 +47,11 @@ export function SiteNav() {
   return (
     <header
       className={`sticky top-0 z-50 transition-colors duration-300 ${
-        scrolled ? "bg-background/90 backdrop-blur-sm" : "bg-transparent"
+        open
+          ? "bg-background"
+          : scrolled
+            ? "bg-background/90 backdrop-blur-sm"
+            : "bg-transparent"
       }`}
     >
       <div className="container-wide">
@@ -71,14 +83,6 @@ export function SiteNav() {
                   </a>
                 </li>
               ))}
-              <li className="sm:hidden">
-                <a
-                  href="#contact"
-                  className="text-[13px] font-bold uppercase text-foreground"
-                >
-                  {t.nav.contact}
-                </a>
-              </li>
               <li className="flex items-center gap-1.5">
                 {langBtn("en")}
                 <span aria-hidden className="text-foreground/25 text-xs">
@@ -86,9 +90,37 @@ export function SiteNav() {
                 </span>
                 {langBtn("nl")}
               </li>
+              <li className="sm:hidden">
+                <button
+                  type="button"
+                  onClick={() => setOpen((o) => !o)}
+                  aria-expanded={open}
+                  aria-controls="mobile-menu"
+                  aria-label={open ? t.nav.closeMenu : t.nav.openMenu}
+                  className="-mr-2.5 flex h-11 w-11 items-center justify-center text-foreground"
+                >
+                  {open ? <X size={24} aria-hidden /> : <Menu size={24} aria-hidden />}
+                </button>
+              </li>
             </ul>
           </nav>
         </div>
+
+        {open && (
+          <ul id="mobile-menu" className="sm:hidden border-t border-separator pb-6">
+            {links.map((link) => (
+              <li key={link.href} className="border-b border-separator">
+                <a
+                  href={link.href}
+                  onClick={() => setOpen(false)}
+                  className="block py-4 text-xl font-bold tracking-tight text-foreground"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     </header>
   );

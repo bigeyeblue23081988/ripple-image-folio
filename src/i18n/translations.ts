@@ -4,11 +4,12 @@ export const translations = {
   en: {
     nav: {
       work: "Work",
-      create: "What we create",
-      location: "Filming location",
-      guesthouse: "Guesthouse",
+      services: "Services",
+      location: "Our place",
       contact: "Contact",
       backToTop: "Bigeye Blue — back to top",
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
     },
     intro: {
       label: "Bigeye Blue",
@@ -21,17 +22,13 @@ export const translations = {
     hero: {
       line1: "Looking beyond",
       line2: "the obvious",
-      sub: "A house where people and stories meet.",
+      sub: "A place where people and stories meet.",
       tagline:
         "Bigeye Blue is a production house in Ghent for documentary, reportage and stories that go further than the obvious.",
-      ctaPrimary: "Book the location",
       ctaSecondary: "Talk to us",
       ctaWork: "See our work",
-      ctaLocation: "See the filming location",
-      ctaGuesthouse: "See the guesthouse",
+      ctaLocation: "See our place",
       ctaProduction: "Talk about an idea",
-      ctaBookLocation: "Book a filming location",
-      ctaBookGuesthouse: "Book the guesthouse",
       overlayLine1: "A production house in Ghent",
       overlayLine2: "A place where people and stories meet.",
     },
@@ -42,75 +39,66 @@ export const translations = {
       soundOff: "Sound off",
       ariaLabel: "Bigeye Blue showreel — fragments of our documentaries and productions",
     },
-    facts: {
-      label: "Practical",
-      title: "Good to know",
-      items: [
-        { k: "Location", v: "Ghent, Belgium — 5 minutes from the historic centre" },
-        { k: "On site", v: "Recording studio for video, interviews and podcast" },
-        { k: "Stay over", v: "Guesthouse rooms for crew and guests" },
-      ],
-      cta: "Request rates & availability",
-    },
     figures: {
       houseCaption: "The house",
       houseSub: "Ghent, Belgium",
       houseAlt:
-        "The Bigeye Blue urban villa in Ghent at dusk, a filming location and guesthouse in a 19th-century building with a contemporary glass insert",
+        "The 19th-century building in Ghent where Bigeye Blue works, at dusk, with a contemporary glass insert",
       hallCaption: "Entrance hall",
       hallAlt:
-        "Entrance hall of the filming location in Ghent, with a floating staircase and a view through to the patio",
-      patioCaption: "Patio",
-      patioAlt:
-        "The patio, a quiet outdoor courtyard for film shoots, framed by whitewashed brick and green planting",
-      stairwellCaption: "Steel & glass stairwell",
-      stairwellAlt:
-        "Industrial steel-and-glass stairwell with skylight, a striking photo shoot location in Ghent",
+        "Entrance hall of the building in Ghent, with a floating staircase and a view through to the patio",
       gardenCaption: "The garden table",
       gardenAlt:
-        "A long wooden table in the garden of the urban villa in Ghent, sheltered between climbing green walls",
-      kitchenCaption: "The kitchen",
-      kitchenAlt:
-        "The kitchen under whitewashed timber beams, with a wooden worktop and a long dining table — available for film productions",
-      guestRoomCaption: "Guest room",
-      guestRoomAlt:
-        "Guest room of the Ghent guesthouse under white timber trusses, with a box-spring bed and skylights",
-      bathroomCaption: "Bathroom",
-      bathroomAlt:
-        "Private bathroom of the Ghent guesthouse with a walk-in shower, washbasin and toilet",
-    },
-    create: {
-      label: "What we create",
-      titleStrong: "What we create",
-      titleLight: "",
-      lead: "From first idea to final cut, we make documentary and podcast series in our own studio and on location.",
-      blocks: [
-        {
-          label: "From idea to final cut",
-          text: "Come to us with an idea; we develop it, record it in our own studio in Ghent, and produce it from first conversation to final cut. The location itself is also available for other film crews.",
-        },
-        {
-          label: "Awarded work",
-          text: "Bigeye Blue already made reportages for VRT NWS, Canvas, VRT MAX and Motionmakers. The docu Rainbow nation for Canvas even had a nomination for the 2024 Africa Movie Academy Awards. The docu project 'European Citizen Popsong' received a nomination for the Filipa Filipa Bragança Award in the Edinburgh Festival Fringe. The project toured through whole Europe and beyond afterwards.",
-        },
-      ],
+        "A long wooden table on cobblestones between tall green hedges and whitewashed walls",
+      stairwellCaption: "Steel & glass stairwell",
+      stairwellAlt:
+        "Steel staircase in the whitewashed entrance hall of the building in Ghent, with light falling in along the front door",
     },
     work: {
       label: "Creative work",
       title: "Creative work",
       cta: "Talk to us about your project",
+      series: {
+        title: "Jong &",
+        meta: "Docuseries",
+        text: "Three series about young people, and what you don't see from the outside.",
+        items: [
+          {
+            title: "Jong & op zoek naar een thuis",
+            channel: "VRT MAX",
+            text: "About being young without a place that feels like home.",
+            alt: "A young man with a backpack sitting on a stone balustrade above the railway tracks, cover of the VRT MAX docuseries Jong & op zoek naar een thuis",
+          },
+          {
+            title: "Jong & onzichtbaar ziek",
+            channel: "VRT MAX",
+            text: "About being ill when nobody notices.",
+            alt: "A young woman lying in a bathtub between green tiles, looking up, cover of the VRT MAX docuseries Jong & onzichtbaar ziek",
+          },
+          {
+            title: "Jong & Eenzaam",
+            channel: "VRT MAX",
+            text: "About feeling alone, even among others.",
+            alt: "A young man dancing on a bridge in Ghent, still from the docuseries Jong & Eenzaam for VRT MAX",
+          },
+        ],
+      },
       items: [
         {
           title: "Rainbow Nation",
-          meta: "Documentary — Canvas",
+          channel: "Canvas",
+          meta: "Documentary",
           text: "A documentary about LGBT rights in South Africa. Nominated for the Africa Movie Academy Awards 2024.",
           alt: "Poster of the documentary Rainbow Nation by Marieke Dermul, about LGBT rights in South Africa",
         },
         {
-          title: "Jong & Eenzaam",
-          meta: "Docuseries — VRT MAX",
-          text: "A documentary series for VRT MAX, made for De Warmste Week.",
-          alt: "A young man dancing on a bridge in Ghent, still from the docuseries Jong & Eenzaam for VRT MAX",
+          title: "Pride is Protest!",
+          channel: "Canvas",
+          meta: "Documentary, 2020",
+          text: "New York, fifty years after Stonewall: is Pride still a protest, or mostly a party? Made with Filip Tielens, with support from Fonds Pascal Decroos.",
+          alt: "A demonstrator in New York holding two signs in front of a large trans flag, poster image of the documentary Pride is Protest!",
+          href: "https://www.fondspascaldecroos.org/en/pride-protest",
+          linkLabel: "More about this documentary",
         },
         {
           title: "European Citizen Popsong",
@@ -134,7 +122,7 @@ export const translations = {
         },
         {
           k: "Europe and beyond",
-          v: "The documentaries Pride is protest!, Rainbow Nation and the project European Citizen Popsong toured internationally after its premiere.",
+          v: "The documentaries Pride is Protest!, Rainbow Nation and the project European Citizen Popsong toured internationally after their premieres.",
         },
       ],
     },
@@ -148,62 +136,71 @@ export const translations = {
       photoAlt: "Portrait of director Marieke Dermul, founder of Bigeye Blue",
     },
     location: {
-      label: "Filming location",
-      titleStrong: "Filming location",
-      body: "The whole house is available as a filming location and recording studio for documentaries, fiction, interviews, podcasts, photo shoots and digital content. A unique blend of historic character and contemporary design creates a setting that is both authentic and visually compelling — five minutes from Ghent's historic centre.",
-    },
-    guesthouse: {
-      label: "Guesthouse",
-      titleLine1: "A production place",
-      titleLine2: "where you can stay",
-      body: "Studio, filming location, patio and guest rooms in one 19th-century coach house in Ghent. Handy for shooting days that run long, interview days with several guests, podcast recordings, and crews travelling in from further away — work downstairs, sleep upstairs.",
+      label: "Our place",
+      titleStrong: "Our place",
+      body: "Bigeye Blue works from a 19th-century building in Ghent, with whitewashed brick, steel, glass and plenty of daylight. This is where we develop our stories and now and then film for our own productions.",
     },
     clients: { label: "Clients" },
     contact: {
       label: "Contact",
-      title: "Would you like to work with us or book our location?",
-      body: "Do you have an idea for a reportage, a podcast, a documentary, or just an idea that could still go anywhere? Would you like to book our location for a beautiful film shoot? Or stay in our guesthouse? Feel free to get in touch! We are ready for you with passion.",
+      title: "Would you like to work with us?",
+      body: "Do you have an idea for a reportage, a podcast, a documentary, or just an idea that could still go anywhere? Feel free to get in touch.",
       cta: "Talk to us",
     },
     ticker: [
       { label: "Documentary", href: "#work" },
-      { label: "Podcast", href: "#what-we-create" },
+      { label: "Podcast", href: "#services" },
       { label: "Reportage", href: "#work" },
-      { label: "Interviews", href: "#filming-location" },
-      { label: "Studio", href: "#filming-location" },
-      { label: "Guesthouse", href: "#guesthouse" },
+      { label: "Interviews", href: "#services" },
     ],
-    footer: { place: "Bigeye Blue — Ghent, Belgium" },
-    seo: {
+    footer: { city: "Ghent, Belgium" },
+    services: {
       ariaLabel: "Services",
       label: "Services",
-      title: "Documentary filmmaking & video production",
-      paragraphs: [
-        "Bigeye Blue makes documentaries, reportages, podcasts and audiovisual stories. Based in Ghent, we help tell authentic stories through cinematic filmmaking and powerful storytelling. The core is meaningful storytelling and socially relevant stories that set things in motion.",
-        "From documentary series and television productions to digital content: we develop visual stories that connect and make an impact.",
-        "Our services include documentary and video production — all from our studio and filming location in Ghent, Belgium.",
-      ],
-      keywords: [
-        "Documentary filmmaking",
-        "Video production",
-        "Storytelling",
-        "Based in Ghent, Belgium",
+      title: "What we can do for you",
+      lead: "From first conversation to final cut. We have worked for VRT NWS, Canvas, VRT MAX and Motionmakers, among others.",
+      items: [
+        {
+          title: "Documentary & docuseries",
+          text: "From idea and pitch file to directing and editing.",
+        },
+        {
+          title: "Reportage & video",
+          text: "Short stories for news, online and social media.",
+        },
+        {
+          title: "Podcast",
+          text: "Concept, interviews, recording and editing.",
+        },
+        {
+          title: "Editorial & articles",
+          text: "Digging into subjects, checking facts and writing stories.",
+        },
+        {
+          title: "Locations & production",
+          text: "We find the right place for your story and organise the shooting day.",
+        },
+        {
+          title: "Workshops & talks",
+          text: "On interviewing, documentary making and handling vulnerable stories.",
+        },
       ],
     },
     meta: {
       title: "Bigeye Blue | Documentary filmmaking & video production in Ghent",
       description:
-        "Bigeye Blue is a Ghent-based production house for documentaries, video production and storytelling. With a filming location, recording studio and guesthouse in Belgium.",
+        "Bigeye Blue is a Ghent-based production house for documentaries, video production and storytelling.",
     },
   },
   nl: {
     nav: {
       work: "Werk",
-      create: "Wat we maken",
-      location: "Filmlocatie",
-      guesthouse: "Gastenverblijf",
+      services: "Diensten",
+      location: "Onze plek",
       contact: "Contact",
       backToTop: "Bigeye Blue — terug naar boven",
+      openMenu: "Menu openen",
+      closeMenu: "Menu sluiten",
     },
     intro: {
       label: "Bigeye Blue",
@@ -216,17 +213,13 @@ export const translations = {
     hero: {
       line1: "Looking beyond",
       line2: "the obvious",
-      sub: "Een huis waar mensen en verhalen elkaar ontmoeten.",
+      sub: "Een plek waar mensen en verhalen elkaar ontmoeten.",
       tagline:
         "Bigeye Blue is een productiehuis in Gent voor documentaires, reportages en verhalen die verder gaan dan het voor de hand liggende.",
-      ctaPrimary: "Boek de locatie",
       ctaSecondary: "Praat met ons",
       ctaWork: "Bekijk ons werk",
-      ctaLocation: "Bekijk de filmlocatie",
-      ctaGuesthouse: "Bekijk het gastenverblijf",
+      ctaLocation: "Bekijk onze plek",
       ctaProduction: "Over een idee praten",
-      ctaBookLocation: "Boek een filmlocatie",
-      ctaBookGuesthouse: "Boek het gastenverblijf",
       overlayLine1: "Een productiehuis in Gent",
       overlayLine2: "Een plek waar mensen en verhalen elkaar ontmoeten.",
     },
@@ -237,75 +230,66 @@ export const translations = {
       soundOff: "Geluid uit",
       ariaLabel: "Showreel van Bigeye Blue — fragmenten uit onze documentaires en producties",
     },
-    facts: {
-      label: "Praktisch",
-      title: "Goed om te weten",
-      items: [
-        { k: "Locatie", v: "Gent, België — op 5 minuten van het historische centrum" },
-        { k: "Ter plaatse", v: "Opnamestudio voor video, interviews en podcast" },
-        { k: "Overnachten", v: "Gastenkamers voor crew en gasten" },
-      ],
-      cta: "Tarieven & beschikbaarheid aanvragen",
-    },
     figures: {
       houseCaption: "Het huis",
       houseSub: "Gent, België",
       houseAlt:
-        "De Bigeye Blue urban villa in Gent bij valavond, een filmlocatie en gastenverblijf in een 19de-eeuws pand met een hedendaagse glaspartij",
+        "Het 19de-eeuwse pand in Gent van waaruit Bigeye Blue werkt, bij valavond, met een hedendaagse glaspartij",
       hallCaption: "Inkomhal",
       hallAlt:
-        "Inkomhal van de filmlocatie in Gent, met zwevende trap en doorkijk naar de patio",
-      patioCaption: "Patio",
-      patioAlt:
-        "De patio, een rustige buitenruimte voor filmopnames, omkaderd door witgekalkte baksteen en groen",
-      stairwellCaption: "Trappenhuis in staal & glas",
-      stairwellAlt:
-        "Industrieel trappenhuis in staal en glas met dakraam, een opvallende fotoshootlocatie in Gent",
+        "Inkomhal van het pand in Gent, met zwevende trap en doorkijk naar de patio",
       gardenCaption: "De tuintafel",
       gardenAlt:
-        "Een lange houten tafel in de tuin van de urban villa in Gent, beschut tussen begroeide muren",
-      kitchenCaption: "De keuken",
-      kitchenAlt:
-        "De keuken onder witgekalkte balken, met houten werkblad en een lange eettafel — beschikbaar voor filmproducties",
-      guestRoomCaption: "Gastenkamer",
-      guestRoomAlt:
-        "Gastenkamer van het gastenverblijf in Gent onder witte houten spanten, met boxspringbed en dakramen",
-      bathroomCaption: "Badkamer",
-      bathroomAlt:
-        "Private badkamer van het gastenverblijf in Gent met inloopdouche, lavabo en toilet",
-    },
-    create: {
-      label: "Wat we maken",
-      titleStrong: "Wat we maken",
-      titleLight: "",
-      lead: "Van eerste idee tot finale montage maken we documentaires en podcastreeksen in onze eigen studio en op locatie.",
-      blocks: [
-        {
-          label: "Van idee tot finale montage",
-          text: "Kom bij ons met een idee; wij ontwikkelen het, nemen het op in onze eigen studio in Gent en produceren het van eerste gesprek tot finale montage. De locatie is als filmlocatie ook beschikbaar voor andere filmploegen.",
-        },
-        {
-          label: "Bekroond werk",
-          text: "Bigeye Blue maakte al reportages voor VRT NWS, Canvas, VRT MAX en Motionmakers. De docu Rainbow nation voor Canvas werd zelfs genomineerd voor de Africa Movie Academy Awards 2024. Het documentaireproject 'European Citizen Popsong' ontving een nominatie voor de Filipa Filipa Bragança Award op het Edinburgh Festival Fringe. Daarna tourde het project door heel Europa en daarbuiten.",
-        },
-      ],
+        "Een lange houten tafel op kasseien, tussen hoog groen en witgekalkte muren",
+      stairwellCaption: "Trappenhuis in staal & glas",
+      stairwellAlt:
+        "Stalen trap in de witgekalkte inkomhal van het pand in Gent, met daglicht langs de voordeur",
     },
     work: {
       label: "Creatief werk",
       title: "Creatief werk",
       cta: "Praat met ons over jouw project",
+      series: {
+        title: "Jong &",
+        meta: "Docureeksen",
+        text: "Drie reeksen over jongeren en wat je aan de buitenkant niet ziet.",
+        items: [
+          {
+            title: "Jong & op zoek naar een thuis",
+            channel: "VRT MAX",
+            text: "Over jong zijn zonder een plek die als thuis voelt.",
+            alt: "Een jonge man met rugzak op een stenen balustrade boven de sporen, cover van de VRT MAX-docureeks Jong & op zoek naar een thuis",
+          },
+          {
+            title: "Jong & onzichtbaar ziek",
+            channel: "VRT MAX",
+            text: "Over ziek zijn terwijl niemand het merkt.",
+            alt: "Een jonge vrouw ligt in bad tussen groene tegels en kijkt omhoog, cover van de VRT MAX-docureeks Jong & onzichtbaar ziek",
+          },
+          {
+            title: "Jong & Eenzaam",
+            channel: "VRT MAX",
+            text: "Over je alleen voelen, ook tussen anderen.",
+            alt: "Een jonge man die danst op een brug in Gent, beeld uit de docureeks Jong & Eenzaam voor VRT MAX",
+          },
+        ],
+      },
       items: [
         {
           title: "Rainbow Nation",
-          meta: "Documentaire — Canvas",
+          channel: "Canvas",
+          meta: "Documentaire",
           text: "Een documentaire over de lgbt-rechten in Zuid-Afrika. Genomineerd voor de Africa Movie Academy Awards 2024.",
           alt: "Affiche van de documentaire Rainbow Nation van Marieke Dermul, over de lgbt-rechten in Zuid-Afrika",
         },
         {
-          title: "Jong & Eenzaam",
-          meta: "Docureeks — VRT MAX",
-          text: "Een docureeks voor VRT MAX, naar aanleiding van De Warmste Week.",
-          alt: "Een jonge man die danst op een brug in Gent, beeld uit de docureeks Jong & Eenzaam voor VRT MAX",
+          title: "Pride is Protest!",
+          channel: "Canvas",
+          meta: "Documentaire, 2020",
+          text: "New York, vijftig jaar na Stonewall: is Pride nog een protest, of vooral een feest? Gemaakt met Filip Tielens, met steun van Fonds Pascal Decroos.",
+          alt: "Een betoger in New York met twee protestborden voor een grote transvlag, affichebeeld van de documentaire Pride is Protest!",
+          href: "https://www.fondspascaldecroos.org/nl/pride-is-protest",
+          linkLabel: "Meer over deze documentaire",
         },
         {
           title: "European Citizen Popsong",
@@ -329,7 +313,7 @@ export const translations = {
         },
         {
           k: "Europa en daarbuiten",
-          v: "De documentaires Pride is protest!, Rainbow Nation en het project European Citizen Popsong tourden internationaal na hun première.",
+          v: "De documentaires Pride is Protest!, Rainbow Nation en het project European Citizen Popsong tourden internationaal na hun première.",
         },
       ],
     },
@@ -343,52 +327,60 @@ export const translations = {
       photoAlt: "Portret van regisseur Marieke Dermul, oprichter van Bigeye Blue",
     },
     location: {
-      label: "Filmlocatie",
-      titleStrong: "Filmlocatie",
-      body: "Het volledige huis is beschikbaar als filmlocatie en opnamestudio voor documentaires, fictie, interviews, podcasts, fotoshoots en digitale content. Een unieke mix van historisch karakter en hedendaags design zorgt voor een decor dat authentiek én visueel sterk is — op vijf minuten van het historische centrum van Gent.",
-    },
-    guesthouse: {
-      label: "Gastenverblijf",
-      titleLine1: "Een productieplek",
-      titleLine2: "waar je kan verblijven",
-      body: "Studio, filmlocatie, patio en gastenkamers in één 19de-eeuws koetshuis in Gent. Handig voor draaidagen die uitlopen, interviewdagen met meerdere gasten, podcastopnames en ploegen die van verder komen — beneden werken, boven slapen.",
+      label: "Onze plek",
+      titleStrong: "Onze plek",
+      body: "Bigeye Blue werkt vanuit een 19de-eeuws pand in Gent, met witgekalkte baksteen, staal, glas en veel daglicht. Hier ontwikkelen we onze verhalen en nemen we af en toe op voor onze eigen producties.",
     },
     clients: { label: "Klanten" },
     contact: {
       label: "Contact",
-      title: "Wil je met ons samenwerken of onze locatie boeken?",
-      body: "Heb je een idee voor een reportage, een podcast, een docu of gewoon een idee dat nog alle kanten uit kan? Wil je onze locatie boeken voor een mooie filmopname? Of verblijven in ons gastenverblijf? Neem gerust contact met ons op! Wij staan met passie voor je klaar.",
+      title: "Wil je met ons samenwerken?",
+      body: "Heb je een idee voor een reportage, een podcast, een docu of gewoon een idee dat nog alle kanten uit kan? Neem gerust contact met ons op.",
       cta: "Praat met ons",
     },
     ticker: [
       { label: "Documentaire", href: "#work" },
-      { label: "Podcast", href: "#what-we-create" },
+      { label: "Podcast", href: "#services" },
       { label: "Reportage", href: "#work" },
-      { label: "Interviews", href: "#filming-location" },
-      { label: "Studio", href: "#filming-location" },
-      { label: "Gastenverblijf", href: "#guesthouse" },
+      { label: "Interviews", href: "#services" },
     ],
-    footer: { place: "Bigeye Blue — Gent, België" },
-    seo: {
+    footer: { city: "Gent, België" },
+    services: {
       ariaLabel: "Diensten",
       label: "Diensten",
-      title: "Documentaire & videoproductie",
-      paragraphs: [
-        "Bigeye Blue maakt documentaires, reportages, podcasts en audiovisuele verhalen. Vanuit Gent helpen we authentieke verhalen vertellen door middel van cinematografische beeldtaal en krachtige storytelling. De \"core\" is inhoudelijke storytelling en sociaal maatschappelijke verhalen, die iets in beweging zetten.",
-        "Van documentairereeksen en televisieproducties tot digital content: we ontwikkelen visuele verhalen die raken en impact maken.",
-        "Onze diensten omvatten documentaire en videoproductie — allemaal vanuit onze studio en filmlocatie in Gent, België.",
-      ],
-      keywords: [
-        "Documentaire",
-        "Videoproductie",
-        "Storytelling",
-        "Gevestigd in Gent, België",
+      title: "Wat we voor je kunnen doen",
+      lead: "Van eerste gesprek tot finale montage. We werkten onder meer voor VRT NWS, Canvas, VRT MAX en Motionmakers.",
+      items: [
+        {
+          title: "Documentaire & docureeks",
+          text: "Van idee en dossier tot regie en montage.",
+        },
+        {
+          title: "Reportage & video",
+          text: "Korte verhalen voor nieuws, online en sociale media.",
+        },
+        {
+          title: "Podcast",
+          text: "Concept, interviews, opname en montage.",
+        },
+        {
+          title: "Redactie & artikels",
+          text: "Onderwerpen uitspitten, feiten checken en verhalen schrijven.",
+        },
+        {
+          title: "Locaties & productie",
+          text: "We zoeken de juiste plek voor je verhaal en regelen de opnamedag.",
+        },
+        {
+          title: "Workshops & lezingen",
+          text: "Over interviewen, documentaire maken en omgaan met kwetsbare verhalen.",
+        },
       ],
     },
     meta: {
       title: "Bigeye Blue | Documentaire & videoproductie in Gent",
       description:
-        "Bigeye Blue is een productiehuis in Gent voor documentaires, videoproductie en storytelling. Met filmlocatie, opnamestudio en gastenverblijf in België.",
+        "Bigeye Blue is een productiehuis in Gent voor documentaires, videoproductie en storytelling.",
     },
   },
 } as const;

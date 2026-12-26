@@ -33,16 +33,10 @@ export function IntroSection() {
               {t.hero.ctaWork}
             </a>
             <a
-              href="#filming-location"
+              href="#our-place"
               className="inline-block border border-ink/20 px-6 py-3 text-xs font-bold uppercase tracking-[0.14em] text-ink transition-colors duration-300 hover:border-accent hover:text-accent"
             >
               {t.hero.ctaLocation}
-            </a>
-            <a
-              href="#guesthouse"
-              className="inline-block border border-ink/20 px-6 py-3 text-xs font-bold uppercase tracking-[0.14em] text-ink transition-colors duration-300 hover:border-accent hover:text-accent"
-            >
-              {t.hero.ctaGuesthouse}
             </a>
           </div>
         </div>

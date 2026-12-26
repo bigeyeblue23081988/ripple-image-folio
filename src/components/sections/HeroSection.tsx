@@ -1,7 +1,6 @@
 import { useLang } from "@/i18n/LanguageProvider";
 
-const INTERIOR_IMAGE_URL =
-  "https://ripple-image-folio.lovable.app/__l5e/assets-v1/316e24a5-ec67-439c-b8a2-7c22ffc6cf9c/bigeye-blue-interior.webp";
+const INTERIOR_IMAGE_URL = "/images/bigeye-blue-interior.webp";
 
 export function HeroSection() {
   const { t } = useLang();
@@ -42,16 +41,10 @@ export function HeroSection() {
                 {t.hero.ctaProduction}
               </a>
               <a
-                href="#contact"
+                href="#work"
                 className="inline-block border border-ink-foreground/60 px-6 py-3 text-xs font-bold uppercase tracking-[0.14em] text-ink-foreground transition-colors duration-300 hover:border-accent hover:text-accent"
               >
-                {t.hero.ctaBookLocation}
-              </a>
-              <a
-                href="#contact"
-                className="inline-block border border-ink-foreground/60 px-6 py-3 text-xs font-bold uppercase tracking-[0.14em] text-ink-foreground transition-colors duration-300 hover:border-accent hover:text-accent"
-              >
-                {t.hero.ctaBookGuesthouse}
+                {t.hero.ctaWork}
               </a>
             </div>
           </div>
